@@ -1840,9 +1840,14 @@
       "date": "2026-12-16",
       "level": 1,
       "active": true
+    },
+    {
+      "date": "2026-12-17",
+      "level": 0,
+      "active": false
     }
   ],
-  "total": 651,
+  "total": 652,
   "current_streak": 2,
   "longest_streak": 133,
   "best_day": {
