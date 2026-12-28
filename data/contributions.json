@@ -1823,12 +1823,17 @@
     },
     {
       "date": "2026-12-27",
+      "level": 1,
+      "active": true
+    },
+    {
+      "date": "2026-12-28",
       "level": 0,
       "active": false
     }
   ],
-  "total": 671,
-  "current_streak": 12,
+  "total": 672,
+  "current_streak": 13,
   "longest_streak": 133,
   "best_day": {
     "date": "2026-07-23",
@@ -1848,6 +1853,6 @@
     "2026-09": 30,
     "2026-10": 31,
     "2026-11": 30,
-    "2026-12": 24
+    "2026-12": 25
   }
 }
